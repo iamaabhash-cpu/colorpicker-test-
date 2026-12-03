@@ -1,0 +1,45 @@
+
+#button1{
+    background-color: rgb(27, 254, 27);
+    border-color: black;
+    border-radius: 8px;
+    color: black; 
+    size : 300px; 
+    width: 200px;
+    height: 60px;
+    font-size: 20px;
+
+}
+#button2{
+    background-color: rgb(254, 27, 27);
+    border-color: black;
+    border-radius: 8px;
+    color: black; 
+    size : 300px; 
+    width: 200px;
+    height: 60px;
+    font-size: 20px;
+
+}
+#button3{
+    background-color: rgb(4, 105, 255);
+    border-color: black;
+    border-radius: 8px;
+    color: black; 
+    size : 300px; 
+    width: 200px;
+    height: 60px;
+    font-size: 20px;
+
+}
+#button4{
+    background-color: rgb(133, 131, 131);
+    border-color: black;
+    border-radius: 8px;
+    color: black; 
+    size : 300px; 
+    width: 200px;
+    height: 60px;
+    font-size: 20px;
+
+}
